@@ -140,8 +140,7 @@ body.dark .navBarCadastro .Sair:hover {
 }
 
 .RegrasSenha .regra {
-  display: none;
-  color: red;
+  margin: 3px 0;
 }
 
 .RegrasSenha .ok {
